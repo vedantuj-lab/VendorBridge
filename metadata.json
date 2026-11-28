@@ -1,0 +1,6 @@
+{
+  "name": "VendorBridge",
+  "description": "MSME Vendor Development and Procurement Lifecycle Management Platform — From Vendor Development to Actual Procurement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

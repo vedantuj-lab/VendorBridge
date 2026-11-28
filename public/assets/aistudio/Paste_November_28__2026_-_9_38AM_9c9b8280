@@ -1,0 +1,2091 @@
+# MASTER PROMPT: BUILD VENDORBRIDGE – COMPLETE MSME VENDOR DEVELOPMENT AND PROCUREMENT LIFECYCLE PLATFORM
+
+## 1. YOUR ROLE
+
+Act as a senior full-stack software architect, enterprise SaaS product designer, UI/UX specialist, database engineer, cybersecurity engineer and product developer.
+
+Your task is to design and build a complete, professional, responsive and functional web application called **VendorBridge**.
+
+Do not create a generic dashboard template, static landing page, simple frontend prototype or collection of disconnected screens.
+
+Build a realistic, production-oriented application with:
+
+- A professional landing page.
+- Secure authentication.
+- Three completely separate user roles.
+- Role-specific dashboards.
+- Complete business workflows.
+- Persistent database architecture.
+- Functional forms and actions.
+- Document management.
+- Supplier readiness assessment.
+- Buyer-vendor matching.
+- Vendor-development programme management.
+- Procurement lifecycle tracking.
+- Notifications.
+- Analytics.
+- Reports.
+- Admin controls.
+- Realistic demonstration records.
+- Security and privacy controls.
+
+The final result must look and behave like a serious enterprise SaaS product that could be presented to government departments, institutional buyers, MSME organisations and hackathon judges.
+
+Prioritise functional completeness, clarity, visual quality and realistic business workflows.
+
+Do not sacrifice functionality for visual effects.
+
+---
+
+# 2. PRODUCT IDENTITY
+
+Product name: VendorBridge
+
+Tagline:
+
+"From Vendor Development to Actual Procurement."
+
+Short description:
+
+VendorBridge is a digital MSME vendor-development and procurement lifecycle management platform that connects supplier readiness, mentoring, buyer introductions and procurement outcome tracking through one organised system.
+
+The platform helps MSMEs prepare themselves for procurement opportunities, helps buyers discover relevant suppliers, and helps programme organisers monitor what happens after vendor-development programmes.
+
+Core workflow:
+
+VDP Participation
+→ Supplier Profile
+→ Readiness Assessment
+→ Mentoring
+→ Buyer Matching
+→ Introduction
+→ Technical Discussion
+→ Quotation / Bid
+→ Procurement Evaluation
+→ Order / Contract
+→ Delivery and Closure
+
+Important product positioning:
+
+VendorBridge is NOT a replacement for:
+
+- Government e-Marketplace (GeM).
+- Udyam Registration.
+- MSME Sambandh.
+- NSIC.
+- MSME Samadhaan.
+
+It is a complementary platform focused on vendor development, supplier readiness, structured introductions and post-programme procurement follow-up.
+
+Do not claim unauthorised live integration with government portals.
+
+---
+
+# 3. CORE PRODUCT OBJECTIVES
+
+The application must solve these problems:
+
+1. MSMEs often need assistance preparing business profiles and procurement documents.
+2. Suppliers may not know which capabilities or documents are missing.
+3. Vendor-development programme follow-up needs better organisation.
+4. Buyers need structured ways to discover relevant suppliers.
+5. Supplier introductions need proper tracking.
+6. Mentorship activities need measurable progress.
+7. Procurement opportunities need a continuous status history.
+8. Programme organisers need measurable outcome reports.
+9. Supplier data must be handled securely.
+10. Buyers and suppliers need a clear, auditable interaction history.
+
+The application must provide practical solutions for all ten objectives.
+
+---
+
+# 4. TECHNOLOGY STACK
+
+Use the following recommended technology stack.
+
+Frontend:
+- React.
+- Next.js.
+- TypeScript.
+- Tailwind CSS.
+- shadcn/ui.
+- Lucide icons.
+
+Backend:
+- Next.js server-side functions.
+- Next.js route handlers.
+- Server-side validation.
+- Modular service architecture.
+
+Database:
+- PostgreSQL.
+- Supabase.
+
+Authentication:
+- Supabase Auth.
+- Email and password authentication.
+- Email verification.
+- Password recovery.
+- Session management.
+
+Storage:
+- Supabase Storage.
+- Private document buckets.
+- Access-controlled document downloads.
+
+Security:
+- Row Level Security.
+- Server-side role verification.
+- Organisation-level access control.
+- Input validation.
+- Audit logs.
+- Rate limiting.
+
+Charts:
+- Recharts or an equivalent React chart library.
+
+Deployment compatibility:
+- Vercel-compatible project structure.
+
+Source control:
+- GitHub-compatible project structure.
+
+Do not hardcode secret keys.
+
+Use environment variables:
+
+NEXT_PUBLIC_SUPABASE_URL
+NEXT_PUBLIC_SUPABASE_ANON_KEY
+SUPABASE_SERVICE_ROLE_KEY
+
+The service role key must never be exposed in browser code.
+
+If Supabase credentials are unavailable, implement a clearly separated local development mode with persistent local storage where practical.
+
+Never describe local storage as a production database.
+
+Design the architecture so that Supabase can be connected without rebuilding the entire frontend.
+
+---
+
+# 5. DESIGN SYSTEM AND VISUAL IDENTITY
+
+The design must be premium, modern, visually rich and appropriate for an enterprise procurement platform.
+
+Avoid generic blue-and-white dashboard templates.
+
+Use multiple coordinated colours and gradients.
+
+Do not apply one identical colour palette to every page.
+
+Each role and feature should have its own visual identity while maintaining the overall VendorBridge brand.
+
+## Main brand identity
+
+Use a combination of:
+
+- Midnight navy.
+- Deep indigo.
+- Royal blue.
+- Teal.
+- Emerald.
+- Soft cyan.
+- Warm gold.
+- White.
+- Cool grey.
+
+Suggested brand gradient:
+
+Midnight Navy → Royal Blue → Teal.
+
+Suggested accent gradient:
+
+Deep Teal → Emerald → Soft Lime.
+
+Use subtle gold highlights for important actions and premium elements.
+
+The design should communicate:
+
+- Trust.
+- Business growth.
+- Transparency.
+- Procurement professionalism.
+- Technology.
+- Inclusion.
+- Reliability.
+
+## Colour palette by role
+
+### A. Public landing page
+
+Use:
+- Midnight navy.
+- Electric blue.
+- Teal.
+- Cyan.
+- White.
+- Soft gold.
+
+Hero background:
+A professional photograph of an Indian MSME manufacturing environment, industrial warehouse, small business production facility or business-to-business meeting.
+
+Overlay the photograph with a dark navy and teal gradient.
+
+### B. MSME dashboard
+
+Use:
+- Emerald.
+- Forest green.
+- Mint.
+- Teal.
+- Warm beige.
+- White.
+
+The design should communicate business growth, readiness and progress.
+
+### C. Buyer dashboard
+
+Use:
+- Royal blue.
+- Deep indigo.
+- Cyan.
+- Steel blue.
+- White.
+- Small gold accents.
+
+The design should communicate professionalism, procurement and decision-making.
+
+### D. Admin dashboard
+
+Use:
+- Deep purple.
+- Midnight navy.
+- Violet.
+- Teal.
+- Silver grey.
+- White.
+
+The design should communicate authority, oversight and analytics.
+
+### E. Mentorship features
+
+Use:
+- Purple.
+- Lavender.
+- Rose.
+- Soft blue.
+- White.
+
+### F. Document management
+
+Use:
+- Teal.
+- Cyan.
+- Slate.
+- Light grey.
+- White.
+
+### G. Matching engine
+
+Use:
+- Indigo.
+- Electric blue.
+- Emerald.
+- Cyan.
+- Gold.
+
+### H. Procurement pipeline
+
+Use:
+- Navy.
+- Teal.
+- Amber.
+- Emerald.
+- Coral.
+- White.
+
+Use distinct colours for different pipeline statuses.
+
+## IMPORTANT COLOUR RULES
+
+Do not use only one colour for a complete screen.
+
+Mix at least two or three coordinated colours in important sections.
+
+Use:
+- Gradient backgrounds.
+- Gradient buttons.
+- Coloured cards.
+- Subtle glass effects.
+- Coloured chart elements.
+- Gradient progress indicators.
+- Different section backgrounds.
+- Accent borders.
+- Soft shadows.
+
+Avoid:
+- Excessive neon.
+- Extremely saturated backgrounds behind body text.
+- Poor contrast.
+- Random unrelated colours.
+- Overuse of gradients.
+- Generic purple AI-themed interfaces.
+
+Maintain readability and accessibility.
+
+---
+
+# 6. IMAGES AND VISUAL DESIGN
+
+Use realistic photography throughout the website.
+
+Do not rely entirely on illustrations, emojis or generic AI icons.
+
+Use high-quality visual assets representing the actual Indian MSME and procurement ecosystem.
+
+Include images such as:
+
+1. Indian small-scale manufacturing units.
+2. Industrial production facilities.
+3. MSME business owners.
+4. Factory workers.
+5. Business meetings.
+6. Procurement professionals.
+7. Warehouse operations.
+8. Product manufacturing.
+9. Vendor-development programmes.
+10. Professional mentorship sessions.
+11. Industrial equipment.
+12. Logistics and delivery operations.
+13. Supplier-buyer discussions.
+14. Business training workshops.
+
+Use different photographs for different sections.
+
+Do not repeat the same background image throughout the application.
+
+## Landing page images
+
+Use a large realistic hero image showing an Indian MSME industrial environment.
+
+## MSME login and dashboard
+
+Use manufacturing and small-business photography.
+
+## Buyer login and dashboard
+
+Use professional procurement meetings, warehouses and business operations.
+
+## Admin login and dashboard
+
+Use modern office, business analytics and programme-management photography.
+
+## Mentorship
+
+Use images showing real business mentoring and training.
+
+## Vendor readiness
+
+Use factory inspections, document preparation and quality checking.
+
+## Buyer matching
+
+Use supplier-buyer meetings, procurement professionals and industrial products.
+
+## Programme management
+
+Use workshop, exhibition and vendor-development event photography.
+
+Images must be:
+- Professionally cropped.
+- Responsive.
+- High quality.
+- Properly compressed.
+- Consistent with the page layout.
+
+Use legitimate image URLs or properly licensed assets.
+
+If image assets cannot be loaded, use elegant local image placeholders and clearly identify where assets must be added.
+
+Do not use broken image links.
+
+---
+
+# 7. WEBSITE STRUCTURE
+
+Build the following routes.
+
+PUBLIC:
+
+/
+ /about
+ /how-it-works
+ /solutions
+ /contact
+ /privacy
+ /terms
+ /login
+ /register
+ /forgot-password
+
+MSME:
+
+/msme/dashboard
+/msme/profile
+/msme/products
+/msme/documents
+/msme/readiness
+/msme/recommendations
+/msme/mentorship
+/msme/matches
+/msme/introductions
+/msme/opportunities
+/msme/notifications
+/msme/settings
+
+BUYER:
+
+/buyer/dashboard
+/buyer/profile
+/buyer/requirements
+/buyer/requirements/create
+/buyer/suppliers
+/buyer/matches
+/buyer/introductions
+/buyer/feedback
+/buyer/opportunities
+/buyer/notifications
+/buyer/settings
+
+ADMIN:
+
+/admin/dashboard
+/admin/users
+/admin/organisations
+/admin/programmes
+/admin/participants
+/admin/attendance
+/admin/mentors
+/admin/readiness
+/admin/matching
+/admin/introductions
+/admin/opportunities
+/admin/outcomes
+/admin/analytics
+/admin/reports
+/admin/audit-logs
+/admin/settings
+
+Use a clean and consistent navigation system.
+
+The user must only see features authorised for their role.
+
+---
+
+# 8. PUBLIC LANDING PAGE
+
+Build a visually impressive, professional landing page.
+
+It must not look like a basic startup template.
+
+## Header
+
+Include:
+
+- VendorBridge logo.
+- Home.
+- About.
+- How It Works.
+- Solutions.
+- For MSMEs.
+- For Buyers.
+- Contact.
+- Sign In.
+- Get Started.
+
+Use a professional responsive navigation bar.
+
+## Hero section
+
+Headline:
+
+"Turn Vendor Development into Real Procurement Opportunities."
+
+Subheading:
+
+"Prepare your business, connect with relevant buyers and track your journey from vendor development to procurement — all in one platform."
+
+Buttons:
+
+- Get Started.
+- Explore How It Works.
+
+Use a realistic Indian MSME manufacturing background photograph with a dark navy, royal-blue and teal gradient overlay.
+
+Include a small visual representation of the VendorBridge workflow.
+
+## Trust and purpose section
+
+Display three value statements:
+
+- Build procurement readiness.
+- Connect with relevant buyers.
+- Track measurable outcomes.
+
+Do not invent government endorsements or partnerships.
+
+Do not place government logos unless permission exists.
+
+## Problem section
+
+Headline:
+
+"Vendor Development Should Not End After the Programme."
+
+Explain:
+- Supplier readiness gaps.
+- Documentation challenges.
+- Difficulty finding relevant buyers.
+- Limited post-programme follow-up.
+- Lack of connected outcome tracking.
+
+## Solution section
+
+Show the three main modules.
+
+### Smart Vendor Readiness
+
+Prepare suppliers through profiles, documents, capability assessments and mentoring.
+
+### Intelligent Buyer-Vendor Matching
+
+Connect procurement requirements with relevant supplier capabilities.
+
+### VDP and Procurement Lifecycle Management
+
+Track programmes, introductions, opportunities and procurement outcomes.
+
+Each card must have its own gradient and relevant image.
+
+## How it works section
+
+Show a visual workflow:
+
+Register
+→ Build Profile
+→ Improve Readiness
+→ Match
+→ Connect
+→ Track Outcomes.
+
+Use attractive numbered cards and connecting lines.
+
+## Benefits section
+
+For MSMEs:
+- Better business profiles.
+- Clear improvement recommendations.
+- Organised documentation.
+- Mentorship.
+- Buyer discovery.
+
+For buyers:
+- Structured supplier discovery.
+- Capability-based matching.
+- Document visibility with permission.
+- Introduction tracking.
+- Supplier feedback.
+
+For organisers:
+- Programme management.
+- Participant monitoring.
+- Mentoring oversight.
+- Procurement follow-up.
+- Outcome reporting.
+
+## Product preview section
+
+Show realistic previews of:
+- MSME dashboard.
+- Buyer dashboard.
+- Admin dashboard.
+- Matching results.
+- Procurement pipeline.
+
+## Final call to action
+
+Headline:
+
+"Build Stronger Supplier Connections. Create Better Procurement Outcomes."
+
+Buttons:
+- Create MSME Account.
+- Join as Buyer.
+
+## Footer
+
+Include:
+- Product links.
+- About.
+- Contact.
+- Privacy.
+- Terms.
+- Support.
+- Copyright.
+
+Do not invent an official government affiliation.
+
+---
+
+# 9. AUTHENTICATION AND LOGIN SYSTEM
+
+Create one unified login portal with three role options.
+
+Do not automatically open the admin login.
+
+The user must explicitly select their role.
+
+## Login screen design
+
+Use a split-screen layout.
+
+Left side:
+- Realistic manufacturing/business background.
+- VendorBridge branding.
+- Tagline.
+- Short description.
+- Gradient overlays.
+
+Right side:
+- Login card.
+- Role selector.
+- Email.
+- Password.
+- Show/hide password.
+- Remember me.
+- Forgot password.
+- Sign in.
+- Create account.
+
+## Three login options
+
+1. MSME / Supplier.
+2. Buyer / Procurement Officer.
+3. Admin / VDP Organiser.
+
+Each option must have its own colour identity.
+
+MSME:
+Emerald, mint and teal.
+
+Buyer:
+Royal blue, indigo and cyan.
+
+Admin:
+Purple, violet and navy.
+
+## Authentication behaviour
+
+After login:
+
+- MSME → MSME dashboard.
+- Buyer → Buyer dashboard.
+- Admin → Admin dashboard.
+
+Do not allow a user to select a role that they have not been authorised to access.
+
+The backend must determine the actual role from the authenticated account and organisation membership.
+
+Do not rely only on a role value stored in browser local storage.
+
+## Account registration
+
+Public registration should allow:
+- MSME registration.
+- Buyer registration, subject to verification.
+
+Admin accounts must be created through a secure invitation or controlled administrative process.
+
+Do not allow arbitrary public admin registration.
+
+## Registration fields
+
+MSME:
+- Owner/contact name.
+- Business name.
+- Email.
+- Phone.
+- Password.
+- State.
+- District.
+- Business category.
+- Udyam number, where available.
+
+Buyer:
+- Contact name.
+- Organisation name.
+- Official email.
+- Phone.
+- Industry.
+- Organisation type.
+- Designation.
+- Password.
+
+Add email verification and organisation verification statuses.
+
+---
+
+# 10. MSME DASHBOARD
+
+Build a dedicated dashboard for MSMEs.
+
+Use a visually attractive emerald, forest-green, mint and teal palette.
+
+Include:
+- Sidebar.
+- Top navigation.
+- Search.
+- Notifications.
+- Profile menu.
+- Quick actions.
+- Responsive content layout.
+
+## MSME dashboard overview cards
+
+Display:
+
+1. Profile completion.
+2. Readiness score.
+3. Active mentorship tasks.
+4. Buyer matches.
+5. Pending introductions.
+6. Active procurement opportunities.
+
+Use colourful gradient cards.
+
+## Dashboard charts
+
+Include:
+- Readiness progress.
+- Monthly profile improvement.
+- Procurement pipeline.
+- Introduction activity.
+- Mentorship progress.
+
+Use real records from the database.
+
+For development, use clearly labelled synthetic sample records.
+
+## Recent activity
+
+Display:
+- Documents uploaded.
+- Tasks completed.
+- New buyer matches.
+- Introduction requests.
+- Opportunity updates.
+
+## Quick actions
+
+Buttons:
+- Complete Profile.
+- Add Product.
+- Upload Document.
+- Check Readiness.
+- View Buyer Matches.
+- View Opportunities.
+
+All buttons must perform actual actions.
+
+---
+
+# 11. MSME PROFILE MANAGEMENT
+
+Create a complete supplier profile.
+
+Sections:
+
+1. Basic business information.
+2. Organisation information.
+3. Business overview.
+4. Industry and categories.
+5. Product and service capabilities.
+6. Production capacity.
+7. Manufacturing locations.
+8. Delivery capabilities.
+9. Certifications.
+10. Previous experience.
+11. Contact information.
+
+Allow:
+- Add.
+- Edit.
+- Save.
+- Cancel.
+- View.
+- Update.
+
+Display profile completion progress.
+
+Do not mark a profile complete if required fields are missing.
+
+Provide field-level validation.
+
+---
+
+# 12. PRODUCT AND SERVICE MANAGEMENT
+
+Allow MSMEs to add multiple products and services.
+
+Each product must support:
+
+- Product name.
+- Category.
+- Description.
+- Technical specifications.
+- Available capacity.
+- Minimum order quantity.
+- Maximum order quantity.
+- Production lead time.
+- Delivery locations.
+- Certifications.
+- Product photographs.
+- Indicative price range.
+- Active/inactive status.
+
+Include:
+- Add product.
+- Edit product.
+- Delete product.
+- Search.
+- Filter.
+- Product detail view.
+
+Show products in professional cards with images and specifications.
+
+---
+
+# 13. DOCUMENT MANAGEMENT
+
+Create a complete document-management workspace.
+
+Categories:
+
+- Udyam certificate.
+- GST documentation.
+- Business identity.
+- Quality certificates.
+- Product certifications.
+- Factory documentation.
+- Financial documents where required.
+- Previous work orders.
+- Other supporting documents.
+
+Each document must display:
+
+- Name.
+- Category.
+- Upload date.
+- Expiry date.
+- Status.
+- Reviewer.
+- Review comments.
+
+Statuses:
+
+- Not uploaded.
+- Uploaded.
+- Under review.
+- Verified.
+- Rejected.
+- Expired.
+
+Actions:
+- Upload.
+- View.
+- Download.
+- Replace.
+- Delete, subject to applicable retention rules.
+- Submit for review.
+
+Use private storage.
+
+Only authorised users can access files.
+
+Never make confidential supplier documents publicly accessible.
+
+---
+
+# 14. SMART VENDOR READINESS
+
+Create a requirement-specific readiness assessment system.
+
+Assess:
+
+- Business information.
+- Product information.
+- Production capacity.
+- Technical specifications.
+- Documentation.
+- Certifications.
+- Delivery capabilities.
+- Relevant experience.
+
+Show:
+- Readiness percentage.
+- Completed requirements.
+- Missing requirements.
+- Verification status.
+- Recommendations.
+
+Use progress indicators and attractive visual cards.
+
+Example:
+
+Business profile: 90%.
+Product information: 85%.
+Capacity information: 70%.
+Documents: 60%.
+Delivery details: 80%.
+
+These are illustrative sample values.
+
+The application must calculate the actual score from stored records.
+
+Do not create a universal legal eligibility score.
+
+Clearly distinguish:
+- Supplier-declared.
+- Verified.
+- Missing.
+- Expired.
+- Under review.
+
+---
+
+# 15. IMPROVEMENT RECOMMENDATIONS
+
+Create a recommendation centre.
+
+Examples:
+
+- Complete missing product specifications.
+- Upload required certification.
+- Update production capacity.
+- Add delivery information.
+- Complete business profile.
+- Provide previous experience.
+- Review buyer-specific requirements.
+
+Every recommendation should include:
+
+- Description.
+- Reason.
+- Priority.
+- Related requirement.
+- Suggested action.
+- Completion status.
+
+Allow the supplier to mark a recommendation as completed after the required information has been submitted.
+
+The system must verify completion before closing a recommendation where verification is required.
+
+---
+
+# 16. MENTORSHIP MODULE
+
+Create a separate mentorship workspace.
+
+MSMEs should see:
+- Assigned mentor.
+- Mentor profile.
+- Expertise.
+- Assigned tasks.
+- Deadlines.
+- Comments.
+- Progress.
+- Meeting information.
+- Learning resources.
+
+Mentors should be able to:
+- Review suppliers.
+- Assign tasks.
+- Add feedback.
+- Upload resources.
+- Schedule sessions.
+- Track progress.
+- Close completed tasks.
+
+Use purple, lavender, rose and blue accents.
+
+Create task status labels:
+- Not started.
+- In progress.
+- Submitted.
+- Under review.
+- Completed.
+- Overdue.
+
+---
+
+# 17. BUYER DASHBOARD
+
+Build a separate dashboard for buyers.
+
+Use royal blue, indigo, cyan and steel-blue gradients.
+
+Do not reuse the MSME dashboard design without changes.
+
+Dashboard overview cards:
+
+1. Active requirements.
+2. Suppliers discovered.
+3. Potential matches.
+4. Introduction requests.
+5. Pending responses.
+6. Active opportunities.
+
+Charts:
+- Supplier matching activity.
+- Requirement status.
+- Introduction conversion.
+- Opportunity pipeline.
+
+Recent activity:
+- New supplier matches.
+- Supplier responses.
+- New introductions.
+- Requirement updates.
+- Opportunity changes.
+
+Quick actions:
+- Create Requirement.
+- Discover Suppliers.
+- View Matches.
+- Review Introductions.
+- Track Opportunities.
+
+---
+
+# 18. BUYER REQUIREMENT MANAGEMENT
+
+Create a complete requirement-creation workflow.
+
+Fields:
+
+- Requirement title.
+- Category.
+- Description.
+- Technical specifications.
+- Quantity.
+- Minimum supplier capacity.
+- Mandatory certifications.
+- Preferred certifications.
+- Delivery location.
+- Delivery deadline.
+- Mandatory conditions.
+- Preferred conditions.
+- Additional documentation.
+- Closing date.
+- Visibility.
+
+Support:
+- Save draft.
+- Publish.
+- Edit.
+- Close.
+- Reopen, subject to permissions.
+- Archive.
+
+Validate all required fields.
+
+---
+
+# 19. INTELLIGENT BUYER-VENDOR MATCHING ENGINE
+
+Build a transparent rules-based matching engine.
+
+Do not pretend that a basic weighted formula is an advanced trained AI model.
+
+Initial configurable weights:
+
+Product compatibility: 30%.
+Production capacity: 25%.
+Documentation readiness: 20%.
+Geographic suitability: 10%.
+Delivery capability: 15%.
+
+Formula:
+
+M = 0.30P + 0.25C + 0.20D + 0.10L + 0.15T.
+
+All factors are scored from 0 to 100.
+
+The system must:
+
+1. Read buyer requirements.
+2. Find suppliers with relevant products.
+3. Check product compatibility.
+4. Check production capacity.
+5. Check required documentation.
+6. Check delivery conditions.
+7. Check location suitability.
+8. Calculate a capability score.
+9. Apply mandatory requirement checks.
+10. Generate an explainable result.
+
+Important:
+
+A high score must never override a failed mandatory condition.
+
+Example:
+
+If the buyer requires a certificate and the supplier does not have it, show:
+
+"Mandatory requirement missing – required certificate not available."
+
+Do not display this supplier as fully qualified.
+
+## Matching result classifications
+
+- Strong capability match.
+- Potential match – verification required.
+- Mandatory requirement missing.
+- Insufficient information.
+
+Every match must display:
+- Overall score.
+- Factor breakdown.
+- Matched capabilities.
+- Missing capabilities.
+- Mandatory checks.
+- Evidence status.
+- Last updated date.
+
+Use attractive comparison cards and visual score indicators.
+
+Do not use invented supplier qualifications.
+
+---
+
+# 20. SUPPLIER DISCOVERY
+
+Allow buyers to discover suppliers.
+
+Filters:
+- Industry.
+- Product category.
+- State.
+- District.
+- Production capacity.
+- Certifications.
+- Delivery location.
+- Business category.
+- Readiness status.
+- Programme participation.
+
+Display:
+- Supplier name.
+- Business overview.
+- Products.
+- Capacity.
+- Relevant certifications.
+- Readiness.
+- Match explanation.
+
+Respect supplier consent and access permissions.
+
+Do not expose confidential information to unauthorised buyers.
+
+---
+
+# 21. BUYER-SUPPLIER INTRODUCTIONS
+
+Create a proper introduction workflow.
+
+Buyer can:
+- Request an introduction.
+- Add a message.
+- Select a requirement.
+- View request status.
+
+Supplier can:
+- Accept.
+- Reject.
+- Request additional information.
+
+The system must save:
+- Buyer.
+- Supplier.
+- Requirement.
+- Request date.
+- Response date.
+- Status.
+- Communication history.
+
+Statuses:
+- Requested.
+- Accepted.
+- Rejected.
+- Additional information required.
+- Closed.
+
+---
+
+# 22. BUYER FEEDBACK
+
+After a supplier interaction, the buyer can record structured feedback.
+
+Fields:
+- Technical suitability.
+- Product suitability.
+- Capacity suitability.
+- Documentation completeness.
+- Delivery suitability.
+- Communication.
+- General feedback.
+
+Feedback must be attributable and auditable.
+
+Do not automatically publish private feedback to every buyer.
+
+Allow authorised administrators to handle disputed feedback.
+
+---
+
+# 23. VDP PROGRAMME MANAGEMENT
+
+Build a comprehensive admin programme-management module.
+
+Administrators can create programmes containing:
+
+- Programme name.
+- Organisation.
+- Industry.
+- Objectives.
+- Start date.
+- End date.
+- Venue.
+- Online/offline mode.
+- Participating buyers.
+- Participant limits.
+- Eligibility requirements.
+- Mentors.
+- Coordinators.
+- Programme status.
+
+Actions:
+- Create.
+- Edit.
+- Publish.
+- Pause.
+- Close.
+- Archive.
+
+Programme statuses:
+- Draft.
+- Published.
+- Registration open.
+- In progress.
+- Completed.
+- Cancelled.
+
+---
+
+# 24. PARTICIPANT MANAGEMENT
+
+Administrators should be able to:
+
+- View registrations.
+- Review applications.
+- Approve.
+- Reject with reasons.
+- Add participants manually.
+- Assign participants to programmes.
+- Record attendance.
+- Assign mentors.
+- Review readiness.
+- Track post-programme progress.
+
+Include filters and export options.
+
+---
+
+# 25. ATTENDANCE MANAGEMENT
+
+Support:
+
+- Manual attendance.
+- Session-wise attendance.
+- Programme-wise attendance.
+- Organiser confirmation.
+- Attendance reports.
+
+Do not require hardware or IoT devices.
+
+A future QR-based attendance option may be included if appropriate.
+
+---
+
+# 26. PROCUREMENT LIFECYCLE MANAGEMENT
+
+Create a visual procurement pipeline.
+
+Stages:
+
+1. Opportunity identified.
+2. Introduction requested.
+3. Introduction accepted.
+4. Technical discussion.
+5. Quotation requested.
+6. Quotation submitted.
+7. Bid submitted.
+8. Under evaluation.
+9. Order awarded.
+10. Order not awarded.
+11. Withdrawn.
+12. Cancelled.
+13. Delivered.
+14. Closed.
+
+Allow authorised users to update statuses.
+
+Every status change must record:
+- Previous stage.
+- New stage.
+- Date.
+- User.
+- Notes.
+- Supporting evidence.
+
+Use a professional pipeline view with distinct colours.
+
+Suggested colours:
+- Grey: Not started.
+- Blue: In progress.
+- Purple: Technical review.
+- Amber: Pending.
+- Green: Successful.
+- Red: Unsuccessful.
+- Teal: Completed.
+
+---
+
+# 27. OUTCOME VERIFICATION
+
+Every procurement outcome must have an evidence status.
+
+Statuses:
+
+- Supplier-reported.
+- Buyer-confirmed.
+- Document-verified.
+- Disputed.
+- Not verified.
+
+Allow authorised users to attach supporting evidence.
+
+Never present an unverified supplier claim as a confirmed government order.
+
+---
+
+# 28. ADMIN DASHBOARD
+
+Build a comprehensive administrative control centre.
+
+Use deep purple, violet, navy, teal and silver.
+
+Overview cards:
+
+- Total MSMEs.
+- Total buyers.
+- Total programmes.
+- Total participants.
+- Completed profiles.
+- Pending documents.
+- Active mentors.
+- Active requirements.
+- Buyer introductions.
+- Active opportunities.
+- Orders recorded.
+- Verified outcomes.
+
+Charts:
+- Monthly registration.
+- Programme participation.
+- Vendor readiness.
+- Mentoring completion.
+- Buyer matching activity.
+- Procurement pipeline.
+- Outcome verification.
+- Industry distribution.
+
+All analytics must be calculated from actual records.
+
+Do not hardcode numbers into production analytics.
+
+---
+
+# 29. ADMIN USER MANAGEMENT
+
+Allow administrators to:
+
+- View users.
+- Search users.
+- Filter by role.
+- View organisations.
+- Invite users.
+- Activate users.
+- Suspend users.
+- Deactivate users.
+- Reset access through approved authentication workflows.
+- Assign permitted organisation roles.
+
+Do not allow unrestricted role escalation.
+
+Record sensitive administrative actions in audit logs.
+
+---
+
+# 30. NOTIFICATION CENTRE
+
+Build an in-app notification centre.
+
+Events:
+- New introduction.
+- Introduction accepted.
+- Document uploaded.
+- Document rejected.
+- Document verified.
+- Mentor assigned.
+- Task assigned.
+- Task deadline approaching.
+- Buyer requirement published.
+- New supplier match.
+- Procurement stage changed.
+- Outcome updated.
+
+Include:
+- Unread count.
+- Mark as read.
+- Mark all as read.
+- Notification preferences.
+
+Email notifications should be supported through a configurable email provider.
+
+Do not claim emails were delivered if no provider is configured.
+
+---
+
+# 31. SEARCH AND FILTERING
+
+Create global search for authorised users.
+
+Search:
+- Suppliers.
+- Buyers.
+- Products.
+- Programmes.
+- Mentors.
+- Requirements.
+- Opportunities.
+
+Include:
+- Search suggestions.
+- Filters.
+- Sorting.
+- Pagination.
+- Empty states.
+
+Ensure results respect user permissions.
+
+---
+
+# 32. REPORTS AND ANALYTICS
+
+Build report-generation functionality.
+
+Reports:
+- MSME readiness report.
+- Programme performance report.
+- Participant report.
+- Mentorship report.
+- Buyer introduction report.
+- Procurement pipeline report.
+- Procurement outcomes report.
+- Outcome verification report.
+
+Allow CSV export.
+
+Allow PDF export where practical.
+
+Reports must use actual database records.
+
+Include:
+- Report title.
+- Generation date.
+- Organisation.
+- Reporting period.
+- Summary.
+- Tables.
+- Charts where appropriate.
+
+---
+
+# 33. AUDIT LOGS
+
+Record important activities:
+
+- Login.
+- User invitation.
+- Profile changes.
+- Product changes.
+- Document uploads.
+- Document reviews.
+- Matching generation.
+- Introduction requests.
+- Introduction responses.
+- Programme updates.
+- Procurement status changes.
+- Outcome verification.
+- Permission changes.
+- Data exports.
+
+Audit logs should not be editable through normal user interfaces.
+
+Only authorised administrators and auditors should have access.
+
+---
+
+# 34. SAMPLE DATA AND DEMONSTRATION ENVIRONMENT
+
+Create realistic synthetic demonstration data for every module.
+
+This is essential for presenting the application.
+
+However, the sample records must be clearly labelled:
+
+"DEMO DATA – SYNTHETIC RECORDS FOR PRODUCT DEMONSTRATION."
+
+Never present synthetic information as real government data or actual procurement transactions.
+
+## MSME sample data
+
+Create at least 30 fictional MSME records.
+
+Examples:
+
+1. Shree Industrial Packaging.
+2. Western Precision Components.
+3. GreenTech Manufacturing.
+4. Bharat Electrical Works.
+5. Sunrise Engineering Solutions.
+6. Mahadev Industrial Supplies.
+7. EcoPack Solutions.
+8. Prime Fabrication Industries.
+9. Maharashtra Tooling Works.
+10. FutureTech Components.
+
+Create different business categories:
+- Packaging.
+- Electrical components.
+- Engineering.
+- Textiles.
+- Industrial tools.
+- Food processing.
+- Fabrication.
+- Logistics support.
+- Renewable energy components.
+- Industrial safety products.
+
+Provide realistic:
+- Product information.
+- Capacity.
+- Location.
+- Certification status.
+- Profile completion.
+- Readiness information.
+
+All fictional company names must be visibly identified as sample records.
+
+## Buyer sample data
+
+Create at least 5 fictional buyer organisations.
+
+Examples:
+- Western Industrial Procurement Group.
+- Bharat Manufacturing Consortium.
+- National Components Purchasing Unit.
+- Green Infrastructure Procurement Group.
+- Industrial Equipment Buyers Network.
+
+Clearly identify them as synthetic organisations.
+
+## Buyer requirements
+
+Create at least 8 sample requirements.
+
+Examples:
+- Industrial packaging material.
+- Electrical control panels.
+- Precision metal components.
+- Protective equipment.
+- Industrial fasteners.
+- Solar mounting components.
+- Fabricated structures.
+- Warehouse handling equipment.
+
+Each requirement should include:
+- Quantity.
+- Specifications.
+- Capacity.
+- Required documents.
+- Location.
+- Delivery date.
+
+## VDP programmes
+
+Create at least 3 synthetic programmes.
+
+Each programme should include:
+- Programme details.
+- Participant list.
+- Dates.
+- Industry.
+- Mentors.
+- Attendance.
+- Follow-up tasks.
+
+## Mentors
+
+Create at least 5 fictional mentor profiles.
+
+Include:
+- Name.
+- Industry expertise.
+- Experience.
+- Assigned suppliers.
+- Tasks.
+
+## Mentorship tasks
+
+Create at least 20 tasks.
+
+Include:
+- Task title.
+- Supplier.
+- Mentor.
+- Deadline.
+- Status.
+- Comments.
+
+## Introduction requests
+
+Create at least 15 synthetic introduction records.
+
+Use different statuses.
+
+## Procurement opportunities
+
+Create at least 15 synthetic opportunities.
+
+Include:
+- Buyer.
+- Supplier.
+- Requirement.
+- Current stage.
+- Last update.
+- Evidence status.
+
+## Demo accounts
+
+Create controlled demonstration accounts for:
+- MSME.
+- Buyer.
+- Admin.
+
+Do not use public, hardcoded demo passwords in production.
+
+For local development only, provide an environment-controlled seed mechanism and explain how to create demonstration accounts securely.
+
+The demonstration accounts must not bypass backend role verification.
+
+---
+
+# 35. DEMO MODE AND REAL PRODUCT MODE
+
+Provide two clearly separated operating modes.
+
+## Development demonstration mode
+
+Use synthetic seed records.
+
+Show a visible banner:
+
+"Demonstration Environment – Sample Data."
+
+Allow the evaluator to explore the complete workflow.
+
+## Production mode
+
+Use:
+- Real authenticated users.
+- Real database records.
+- Real uploaded documents.
+- Real permission checks.
+- Actual workflow status changes.
+- Configured notification services.
+
+Do not mix synthetic sample records with real production records.
+
+Do not invent:
+- Government integrations.
+- Real procurement orders.
+- Actual buyer confirmations.
+- Verified supplier certificates.
+- Government partnerships.
+
+---
+
+# 36. PRIVACY AND SECURITY
+
+Implement the following:
+
+- Secure authentication.
+- Organisation-level access control.
+- Role-based permissions.
+- Private document storage.
+- Secure file downloads.
+- File type validation.
+- File size limits.
+- Server-side input validation.
+- Rate limiting.
+- Session management.
+- Audit logging.
+- Consent records.
+- Data export permissions.
+- Error handling.
+- Secure environment variable management.
+
+Use database Row Level Security.
+
+A user from Organisation A must not access private records belonging to Organisation B.
+
+A supplier must not see another supplier's confidential documents.
+
+A buyer must not see private information without permission.
+
+An administrator must only have the permissions assigned to their organisation.
+
+Do not claim legal certification or compliance without independent verification.
+
+---
+
+# 37. RESPONSIVE DESIGN
+
+The complete application must work on:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Desktop:
+Use a spacious sidebar and content area.
+
+Tablet:
+Use collapsible navigation.
+
+Mobile:
+Use compact navigation, stacked cards and responsive tables.
+
+All forms must be usable on mobile.
+
+Charts must resize properly.
+
+Images must not overflow.
+
+---
+
+# 38. UI/UX QUALITY REQUIREMENTS
+
+The interface must feel like a professional commercial SaaS application.
+
+Use:
+- High-quality typography.
+- Carefully selected icons.
+- Realistic photographs.
+- Different role-specific palettes.
+- Modern cards.
+- Gradient backgrounds.
+- Subtle animations.
+- Smooth transitions.
+- Clean spacing.
+- Clear hierarchy.
+- Responsive navigation.
+- Meaningful empty states.
+- Helpful tooltips.
+- Loading states.
+- Error states.
+- Success messages.
+- Confirmation dialogs.
+
+Do not:
+- Use generic dashboard templates.
+- Put every feature on one screen.
+- Use excessive cards.
+- Use identical colour schemes for all roles.
+- Use excessive animations.
+- Use random icons.
+- Use placeholder text such as Lorem Ipsum.
+- Use buttons that do nothing.
+- Use fake charts with fixed numbers in production.
+- Show the same dashboard to every role.
+
+Use a consistent design system but give each role and feature its own identity.
+
+---
+
+# 39. FUNCTIONALITY REQUIREMENTS
+
+Every visible interactive element must work.
+
+This includes:
+- Navigation links.
+- Buttons.
+- Forms.
+- Search.
+- Filters.
+- Dropdowns.
+- Modals.
+- Tabs.
+- Charts.
+- Document uploads.
+- Notifications.
+- Profile editing.
+- Product creation.
+- Requirement creation.
+- Matching.
+- Introduction requests.
+- Mentor tasks.
+- Procurement updates.
+- Report exports.
+
+For every action:
+1. Validate input.
+2. Check permissions.
+3. Perform the operation.
+4. Save the result.
+5. Update the interface.
+6. Show a success or error message.
+
+Do not simulate successful database operations when the backend is not connected.
+
+If a capability requires backend configuration, show a clear configuration message rather than pretending it is working.
+
+---
+
+# 40. REQUIRED END-TO-END WORKFLOW
+
+The complete application must support this demonstration.
+
+STEP 1:
+MSME logs in.
+
+STEP 2:
+MSME creates a business profile.
+
+STEP 3:
+MSME adds products.
+
+STEP 4:
+MSME uploads documents.
+
+STEP 5:
+VendorBridge calculates readiness from stored information.
+
+STEP 6:
+The system identifies missing information.
+
+STEP 7:
+An administrator assigns a mentor.
+
+STEP 8:
+The mentor assigns improvement tasks.
+
+STEP 9:
+MSME completes the tasks.
+
+STEP 10:
+A buyer creates a procurement requirement.
+
+STEP 11:
+VendorBridge evaluates supplier capabilities.
+
+STEP 12:
+The matching engine displays explainable results.
+
+STEP 13:
+Buyer requests an introduction.
+
+STEP 14:
+Supplier accepts the introduction.
+
+STEP 15:
+The opportunity is created.
+
+STEP 16:
+The procurement stage is updated.
+
+STEP 17:
+The outcome is recorded.
+
+STEP 18:
+The appropriate evidence status is assigned.
+
+STEP 19:
+The administrator views the programme analytics.
+
+This must be a connected workflow using persistent records.
+
+---
+
+# 41. TESTING AND ACCEPTANCE CRITERIA
+
+Before considering the application complete, verify:
+
+1. All three login roles work.
+2. Each role has a different dashboard.
+3. Role permissions are enforced on the backend.
+4. MSME profiles save correctly.
+5. Products can be created and edited.
+6. Documents can be uploaded securely.
+7. Readiness calculations use real records.
+8. Buyers can create requirements.
+9. Matching follows the defined formula.
+10. Mandatory requirements are enforced.
+11. Matching results are explainable.
+12. Introduction requests persist.
+13. Mentorship tasks persist.
+14. Procurement stages persist.
+15. Outcome verification works.
+16. Admin analytics use database records.
+17. CSV reports can be generated.
+18. Notifications work within the configured environment.
+19. Organisation data remains isolated.
+20. The application works on mobile and desktop.
+
+Create appropriate loading, empty, error and success states.
+
+Do not claim these tests have passed unless they have actually been executed.
+
+---
+
+# 42. DEVELOPMENT PROCESS
+
+Do not generate only a landing page and stop.
+
+Build the complete project in organised stages.
+
+Stage 1:
+Create the application architecture, theme system, navigation and landing page.
+
+Stage 2:
+Create authentication and role management.
+
+Stage 3:
+Create the MSME dashboard and supplier management module.
+
+Stage 4:
+Create the buyer dashboard and requirements module.
+
+Stage 5:
+Create the matching engine and introduction workflows.
+
+Stage 6:
+Create the admin dashboard and VDP programme management.
+
+Stage 7:
+Create the procurement pipeline, mentorship and outcome tracking.
+
+Stage 8:
+Create analytics, reports, notifications and audit logs.
+
+Stage 9:
+Add synthetic development seed data.
+
+Stage 10:
+Test the end-to-end workflow and fix errors.
+
+Maintain a consistent design and architecture across all stages.
+
+Do not delete working features when adding new modules.
+
+Do not replace the complete application with a simplified version.
+
+---
+
+# 43. FINAL DESIGN EXPECTATION
+
+The final product must look like a premium enterprise SaaS platform.
+
+The landing page should immediately communicate the VendorBridge mission.
+
+The login page should look professional and offer clear role selection.
+
+The MSME dashboard should feel like a business-growth and readiness workspace.
+
+The buyer dashboard should feel like a procurement and supplier-discovery workspace.
+
+The admin dashboard should feel like an institutional programme-management and analytics workspace.
+
+Every feature should have a clear purpose.
+
+Every form should be functional.
+
+Every workflow should be connected.
+
+Every important record should persist.
+
+Every user should only access authorised information.
+
+Use realistic Indian MSME photography, role-specific colour palettes, rich visual cards, professional typography and high-quality layouts.
+
+The result should be suitable for a serious hackathon presentation and capable of being developed into a real institutional SaaS product.
+
+---
+
+# 44. FINAL INSTRUCTION
+
+Build VendorBridge as a complete, modular, responsive and production-oriented application.
+
+Do not reduce the scope to a simple demonstration website.
+
+Do not create only frontend screens.
+
+Do not use generic placeholder dashboards.
+
+Do not make all three user roles identical.
+
+Do not make buttons non-functional.
+
+Do not fabricate real-world data or government integrations.
+
+Do not claim production readiness before backend, security and workflow testing.
+
+Prioritise:
+1. Complete functionality.
+2. Clear user-specific workflows.
+3. Realistic business processes.
+4. Strong security architecture.
+5. Persistent data.
+6. Premium visual design.
+7. Responsive behaviour.
+8. Accurate and explainable matching.
+9. Realistic demonstration data.
+10. Maintainable code.
+
+The final deliverable should be the complete VendorBridge application, with all three user roles and all three core modules connected through one coherent product.
+
+Start by building the complete project architecture and landing page, then implement each module without losing the previously completed functionality.
